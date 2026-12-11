@@ -1,0 +1,21 @@
+# Local tool settings
+.claude/
+
+# Pitch deck: submitted on the Reskilll portal, kept out of the public repo
+*.pptx
+*.pdf
+
+# Android / build
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+.idea/
+*.iml
+
+# Model weights (large files)
+*.gguf
+*.bin
+*.tflite
+*.onnx
